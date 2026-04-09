@@ -1,0 +1,4 @@
+apps:
+  - name: aqi-monitor
+    context:
+      - espressif-esp32-devkitc

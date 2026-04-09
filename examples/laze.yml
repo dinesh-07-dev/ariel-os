@@ -5,6 +5,7 @@ defaults:
 
 subdirs:
   - alloc
+  - aqi-monitor
   - benchmark
   - ble-advertiser
   - ble-scanner

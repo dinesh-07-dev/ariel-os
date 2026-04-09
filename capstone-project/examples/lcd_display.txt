@@ -1,0 +1,52 @@
+16x2 LCD Display — Example Output Sequences
+============================================
+
+The display updates every ~2 seconds.
+
+--- Normal operation (Moderate AQI) ---
++----------------+
+|AQI:078  Moder  |
+|T:23C   H:58%   |
++----------------+
+
+--- Good air quality ---
++----------------+
+|AQI:038  Good   |
+|T:22C   H:50%   |
++----------------+
+
+--- Unhealthy for Sensitive Groups ---
++----------------+
+|AQI:143  UnhSen |
+|T:24C   H:60%   |
++----------------+
+
+--- Unhealthy ---
++----------------+
+|AQI:175  Unhthy |
+|T:28C   H:68%   |
++----------------+
+
+--- Very Unhealthy ---
++----------------+
+|AQI:287  VryUnh |
+|T:30C   H:70%   |
++----------------+
+
+--- Hazardous ---
++----------------+
+|AQI:469  Hazrd! |
+|T:38C   H:90%   |
++----------------+
+
+--- Startup screen (2 seconds) ---
++----------------+
+|  AQI Monitor   |
+|  Ariel OS v1   |
++----------------+
+
+--- Sensor error (DHT22 timeout) ---
++----------------+
+|AQI:---  ------  |
+|T:ERR   H:ERR   |
++----------------+
