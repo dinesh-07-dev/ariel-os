@@ -1,0 +1,34 @@
+INFO AQI Monitor starting...
+INFO LCD initialised at 0x27
+INFO MQ135 ADC on GPIO34
+INFO DHT22 on GPIO4
+INFO --- Reading #1 ---
+INFO   MQ135 raw : 1847
+INFO   Temperature: 23.4 °C
+INFO   Humidity  : 58.2 %
+INFO   AQI       : 142.7  [Unhealthy for Sensitive Groups]
+INFO --- Reading #2 ---
+INFO   MQ135 raw : 1853
+INFO   Temperature: 23.5 °C
+INFO   Humidity  : 58.0 %
+INFO   AQI       : 143.1  [Unhealthy for Sensitive Groups]
+INFO --- Reading #3 ---
+INFO   MQ135 raw : 1840
+INFO   Temperature: 23.4 °C
+INFO   Humidity  : 58.3 %
+INFO   AQI       : 142.2  [Unhealthy for Sensitive Groups]
+INFO --- Reading #4 ---
+INFO   MQ135 raw : 512
+INFO   Temperature: 22.1 °C
+INFO   Humidity  : 50.7 %
+INFO   AQI       : 58.4   [Moderate]
+INFO --- Reading #5 ---
+INFO   MQ135 raw : 3500
+INFO   Temperature: 30.1 °C
+INFO   Humidity  : 70.3 %
+INFO   AQI       : 287.3  [Very Unhealthy]
+INFO --- Reading #6 ---
+INFO   MQ135 raw : 200
+INFO   Temperature: 21.8 °C
+INFO   Humidity  : 48.5 %
+INFO   AQI       : 38.1   [Good]
